@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "luma_companion",
+  "version": "${version}",
+  "name": "Luma Companion",
+  "description": "Uma companheira NPC em português brasileiro para Minecraft Java 1.21.1.",
+  "authors": ["OpenAI"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.luma.companion.LumaCompanion"],
+    "client": ["com.luma.companion.client.LumaCompanionClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.5",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

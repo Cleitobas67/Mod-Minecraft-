@@ -1,0 +1,15 @@
+LUMA COMPANION - COMPILACAO AUTOMATICA
+Minecraft Java 1.21.1 / Fabric
+
+1) No GitHub, crie um repositorio novo (ex.: luma-companion).
+2) Extraia este ZIP no celular.
+3) Abra o repositorio no navegador e use Add file > Upload files.
+4) Envie TODOS os arquivos e pastas que estao dentro da pasta LumaCompanion-1.21.1-Fabric (incluindo a pasta oculta .github).
+   IMPORTANTE: se o navegador nao mostrar .github, ative a exibicao de arquivos ocultos ou envie primeiro a pasta .github separadamente.
+5) Toque em Commit changes. O workflow deve iniciar automaticamente.
+6) No repositorio, abra Actions > Build Luma Companion. Aguarde terminar.
+7) Abra a execucao concluida e baixe o artefato LumaCompanion-Minecraft-1.21.1-Fabric.
+8) Dentro do ZIP do artefato, procure o JAR sem o sufixo -sources. Esse e o mod.
+
+Se a compilacao falhar, abra a execucao em Actions e envie uma captura da parte vermelha do log.
+Este processo apenas compila; nao significa que o mod foi testado no Mojo.
